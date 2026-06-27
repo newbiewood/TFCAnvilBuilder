@@ -3,6 +3,7 @@
 build/
 参考/
 libs/
+tools/
 !gradle/wrapper/gradle-wrapper.jar
 !**/src/**/build/
 
