@@ -1,0 +1,6 @@
+{
+  "type": "tfc:heating",
+  "ingredient": { "item": "woodtfcaddonmod:unfinished_anvil_wrought_iron_6" },
+  "result_fluid": { "amount": 1400, "id": "tfc:metal/wrought_iron" },
+  "temperature": 1535.0
+}

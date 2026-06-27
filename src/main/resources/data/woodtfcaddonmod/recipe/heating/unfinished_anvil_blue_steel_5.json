@@ -1,0 +1,6 @@
+{
+  "type": "tfc:heating",
+  "ingredient": { "item": "woodtfcaddonmod:unfinished_anvil_blue_steel_5" },
+  "result_fluid": { "amount": 1200, "id": "tfc:metal/blue_steel" },
+  "temperature": 1540.0
+}

@@ -1,0 +1,6 @@
+{
+  "type": "tfc:heating",
+  "ingredient": { "item": "woodtfcaddonmod:unfinished_anvil_copper_3" },
+  "result_fluid": { "amount": 800, "id": "tfc:metal/copper" },
+  "temperature": 1080.0
+}

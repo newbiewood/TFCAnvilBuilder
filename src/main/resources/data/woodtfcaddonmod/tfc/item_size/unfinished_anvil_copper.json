@@ -1,0 +1,5 @@
+{
+  "ingredient": [ { "item": "woodtfcaddonmod:unfinished_anvil_copper_1" }, { "item": "woodtfcaddonmod:unfinished_anvil_copper_2" }, { "item": "woodtfcaddonmod:unfinished_anvil_copper_3" }, { "item": "woodtfcaddonmod:unfinished_anvil_copper_4" }, { "item": "woodtfcaddonmod:unfinished_anvil_copper_5" }, { "item": "woodtfcaddonmod:unfinished_anvil_copper_6" } ],
+  "size": "huge",
+  "weight": "very_heavy"
+}

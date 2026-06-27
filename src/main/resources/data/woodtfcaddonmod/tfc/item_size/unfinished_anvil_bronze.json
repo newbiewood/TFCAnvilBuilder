@@ -1,0 +1,5 @@
+{
+  "ingredient": [ { "item": "woodtfcaddonmod:unfinished_anvil_bronze_1" }, { "item": "woodtfcaddonmod:unfinished_anvil_bronze_2" }, { "item": "woodtfcaddonmod:unfinished_anvil_bronze_3" }, { "item": "woodtfcaddonmod:unfinished_anvil_bronze_4" }, { "item": "woodtfcaddonmod:unfinished_anvil_bronze_5" }, { "item": "woodtfcaddonmod:unfinished_anvil_bronze_6" } ],
+  "size": "huge",
+  "weight": "very_heavy"
+}

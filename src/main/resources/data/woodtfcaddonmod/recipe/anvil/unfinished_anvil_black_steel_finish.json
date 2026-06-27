@@ -1,0 +1,8 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": { "item": "woodtfcaddonmod:unfinished_anvil_black_steel_6" },
+  "tier": 4,
+  "rules": ["hit_last", "hit_second_last", "hit_third_last"],
+  "apply_bonus": false,
+  "result": { "count": 1, "id": "tfc:metal/anvil/black_steel" }
+}
