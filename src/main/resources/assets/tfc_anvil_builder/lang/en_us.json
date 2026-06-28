@@ -1,4 +1,5 @@
 {
+  "itemGroup.tfc_anvil_builder": "TFC Anvil Builder",
   "item.tfc_anvil_builder.unfinished_anvil_copper_1": "Unfinished Copper Anvil (Stage 1)",
   "item.tfc_anvil_builder.unfinished_anvil_copper_2": "Unfinished Copper Anvil (Stage 2)",
   "item.tfc_anvil_builder.unfinished_anvil_copper_3": "Unfinished Copper Anvil (Stage 3)",
@@ -52,5 +53,6 @@
   "item.tfc_anvil_builder.unfinished_anvil_red_steel_3": "Unfinished Red Steel Anvil (Stage 3)",
   "item.tfc_anvil_builder.unfinished_anvil_red_steel_4": "Unfinished Red Steel Anvil (Stage 4)",
   "item.tfc_anvil_builder.unfinished_anvil_red_steel_5": "Unfinished Red Steel Anvil (Stage 5)",
-  "item.tfc_anvil_builder.unfinished_anvil_red_steel_6": "Unfinished Red Steel Anvil (Stage 6)"
+  "item.tfc_anvil_builder.unfinished_anvil_red_steel_6": "Unfinished Red Steel Anvil (Stage 6)",
+  "item.tfc_anvil_builder.metal_chunk": "Metal Chunk"
 }

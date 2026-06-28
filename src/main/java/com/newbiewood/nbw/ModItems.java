@@ -22,6 +22,10 @@ public final class ModItems {
 
     public static final Map<String, List<DeferredItem<Item>>> UNFINISHED_ANVILS = new LinkedHashMap<>();
 
+    /** Metal lump recovered from smashing a mold/vessel that holds solidified metal. */
+    public static final DeferredItem<MetalChunkItem> METAL_CHUNK =
+        ITEMS.register("metal_chunk", () -> new MetalChunkItem(new Item.Properties()));
+
     static {
         for (String metal : ANVIL_METALS) {
             final List<DeferredItem<Item>> stages = new ArrayList<>(UNFINISHED_ANVIL_STAGES);
