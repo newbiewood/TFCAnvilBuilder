@@ -1,0 +1,6 @@
+{
+  "ingredient": { "item": "tfc_anvil_builder:unfinished_anvil_black_bronze_6" },
+  "heat_capacity": 40.0,
+  "forging_temperature": 642.0,
+  "welding_temperature": 856.0
+}

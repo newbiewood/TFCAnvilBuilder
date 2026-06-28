@@ -1,0 +1,6 @@
+{
+  "type": "tfc:heating",
+  "ingredient": { "item": "tfc_anvil_builder:unfinished_anvil_blue_steel_3" },
+  "result_fluid": { "amount": 800, "id": "tfc:metal/blue_steel" },
+  "temperature": 1540.0
+}

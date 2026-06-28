@@ -1,7 +1,0 @@
-{
-  "type": "tfc:welding",
-  "first_input": { "tag": "c:double_ingots/wrought_iron" },
-  "second_input": { "tag": "c:double_ingots/wrought_iron" },
-  "tier": 2,
-  "result": { "count": 1, "id": "woodtfcaddonmod:unfinished_anvil_wrought_iron_1" }
-}

@@ -4,10 +4,12 @@
 # This is a build-time authoring helper; it is not shipped in the mod jar.
 set -euo pipefail
 
-MODID="woodtfcaddonmod"
+MODID="tfc_anvil_builder"
 RES="src/main/resources"
 DATA="$RES/data/$MODID"
 ASSETS="$RES/assets/$MODID"
+# Overrides written into TFC's own namespace to disable its default crafting-table anvil recipes.
+TFCDATA="$RES/data/tfc"
 
 # metal | tier | forging_temp | welding_temp | melt_temp
 # tier here is the metal's own tier; the welding/forging recipes use (tier-1) = "use the previous anvil".
@@ -31,7 +33,8 @@ CAP=("11.428572" "17.142858" "22.857144" "28.571430" "34.285716" "40.0")
 MB=(400 600 800 1000 1200 1400)
 
 mkdir -p "$DATA/recipe/welding" "$DATA/recipe/anvil" "$DATA/recipe/heating" \
-         "$DATA/tfc/item_heat" "$DATA/tfc/item_size" "$ASSETS/models/item"
+         "$DATA/tfc/item_heat" "$DATA/tfc/item_size" "$ASSETS/models/item" \
+         "$TFCDATA/recipe/crafting/metal/anvil"
 
 # Cube faces with full-texture UV (box stretches the metal texture, matching bids' use of the anvil icon).
 FACES='"north":{"uv":[0,0,16,16],"texture":"#all"},"south":{"uv":[0,0,16,16],"texture":"#all"},"east":{"uv":[0,0,16,16],"texture":"#all"},"west":{"uv":[0,0,16,16],"texture":"#all"},"up":{"uv":[0,0,16,16],"texture":"#all"},"down":{"uv":[0,0,16,16],"texture":"#all"}'
@@ -106,7 +109,20 @@ EOF
 }
 EOF
 
-  # ---- per-stage: item_heat (heat capacity + forging/welding temps), heating (melt), model ----
+  # ---- disable TFC's default crafting-table anvil recipe (7 double ingots -> anvil) ----
+  # Same resource location as TFC's recipe; this mod loads after TFC so the override wins. The
+  # neoforge:never condition makes the recipe fail to load, leaving welding as the only path.
+  cat > "$TFCDATA/recipe/crafting/metal/anvil/${M}.json" <<EOF
+{
+  "neoforge:conditions": [ { "type": "neoforge:never" } ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": { "#": { "tag": "c:double_ingots/${M}" } },
+  "pattern": ["###", " # ", "###"],
+  "result": { "count": 1, "id": "tfc:metal/anvil/${M}" }
+}
+EOF
+
   TEX="tfc:block/metal/smooth/${M}"
   for idx in 0 1 2 3 4 5; do
     s=$(( idx + 1 ))

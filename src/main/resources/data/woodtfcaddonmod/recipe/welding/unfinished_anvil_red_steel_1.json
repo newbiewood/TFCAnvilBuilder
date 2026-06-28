@@ -1,7 +1,0 @@
-{
-  "type": "tfc:welding",
-  "first_input": { "tag": "c:double_ingots/red_steel" },
-  "second_input": { "tag": "c:double_ingots/red_steel" },
-  "tier": 5,
-  "result": { "count": 1, "id": "woodtfcaddonmod:unfinished_anvil_red_steel_1" }
-}

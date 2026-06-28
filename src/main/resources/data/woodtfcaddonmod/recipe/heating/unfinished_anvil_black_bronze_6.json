@@ -1,6 +1,0 @@
-{
-  "type": "tfc:heating",
-  "ingredient": { "item": "woodtfcaddonmod:unfinished_anvil_black_bronze_6" },
-  "result_fluid": { "amount": 1400, "id": "tfc:metal/black_bronze" },
-  "temperature": 1070.0
-}

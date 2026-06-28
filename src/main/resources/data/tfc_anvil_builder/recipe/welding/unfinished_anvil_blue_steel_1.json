@@ -1,0 +1,7 @@
+{
+  "type": "tfc:welding",
+  "first_input": { "tag": "c:double_ingots/blue_steel" },
+  "second_input": { "tag": "c:double_ingots/blue_steel" },
+  "tier": 5,
+  "result": { "count": 1, "id": "tfc_anvil_builder:unfinished_anvil_blue_steel_1" }
+}

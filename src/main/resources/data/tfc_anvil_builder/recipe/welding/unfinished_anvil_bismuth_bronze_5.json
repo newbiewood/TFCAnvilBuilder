@@ -1,0 +1,7 @@
+{
+  "type": "tfc:welding",
+  "first_input": { "item": "tfc_anvil_builder:unfinished_anvil_bismuth_bronze_4" },
+  "second_input": { "tag": "c:double_ingots/bismuth_bronze" },
+  "tier": 1,
+  "result": { "count": 1, "id": "tfc_anvil_builder:unfinished_anvil_bismuth_bronze_5" }
+}

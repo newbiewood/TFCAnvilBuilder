@@ -1,0 +1,7 @@
+{
+  "type": "tfc:welding",
+  "first_input": { "item": "tfc_anvil_builder:unfinished_anvil_wrought_iron_2" },
+  "second_input": { "tag": "c:double_ingots/wrought_iron" },
+  "tier": 2,
+  "result": { "count": 1, "id": "tfc_anvil_builder:unfinished_anvil_wrought_iron_3" }
+}

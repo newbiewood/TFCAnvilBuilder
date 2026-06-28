@@ -1,0 +1,5 @@
+{
+  "ingredient": [ { "item": "tfc_anvil_builder:unfinished_anvil_bismuth_bronze_1" }, { "item": "tfc_anvil_builder:unfinished_anvil_bismuth_bronze_2" }, { "item": "tfc_anvil_builder:unfinished_anvil_bismuth_bronze_3" }, { "item": "tfc_anvil_builder:unfinished_anvil_bismuth_bronze_4" }, { "item": "tfc_anvil_builder:unfinished_anvil_bismuth_bronze_5" }, { "item": "tfc_anvil_builder:unfinished_anvil_bismuth_bronze_6" } ],
+  "size": "huge",
+  "weight": "very_heavy"
+}

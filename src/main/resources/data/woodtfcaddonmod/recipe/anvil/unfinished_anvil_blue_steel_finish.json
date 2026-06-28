@@ -1,8 +1,0 @@
-{
-  "type": "tfc:anvil",
-  "ingredient": { "item": "woodtfcaddonmod:unfinished_anvil_blue_steel_6" },
-  "tier": 5,
-  "rules": ["hit_last", "hit_second_last", "hit_third_last"],
-  "apply_bonus": false,
-  "result": { "count": 1, "id": "tfc:metal/anvil/blue_steel" }
-}

@@ -1,0 +1,6 @@
+{
+  "ingredient": { "item": "tfc_anvil_builder:unfinished_anvil_copper_1" },
+  "heat_capacity": 11.428572,
+  "forging_temperature": 648.0,
+  "welding_temperature": 864.0
+}

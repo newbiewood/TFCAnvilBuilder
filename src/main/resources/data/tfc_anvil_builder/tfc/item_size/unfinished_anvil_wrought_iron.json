@@ -1,0 +1,5 @@
+{
+  "ingredient": [ { "item": "tfc_anvil_builder:unfinished_anvil_wrought_iron_1" }, { "item": "tfc_anvil_builder:unfinished_anvil_wrought_iron_2" }, { "item": "tfc_anvil_builder:unfinished_anvil_wrought_iron_3" }, { "item": "tfc_anvil_builder:unfinished_anvil_wrought_iron_4" }, { "item": "tfc_anvil_builder:unfinished_anvil_wrought_iron_5" }, { "item": "tfc_anvil_builder:unfinished_anvil_wrought_iron_6" } ],
+  "size": "huge",
+  "weight": "very_heavy"
+}

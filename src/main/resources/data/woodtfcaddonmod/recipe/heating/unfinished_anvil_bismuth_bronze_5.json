@@ -1,6 +1,0 @@
-{
-  "type": "tfc:heating",
-  "ingredient": { "item": "woodtfcaddonmod:unfinished_anvil_bismuth_bronze_5" },
-  "result_fluid": { "amount": 1200, "id": "tfc:metal/bismuth_bronze" },
-  "temperature": 985.0
-}

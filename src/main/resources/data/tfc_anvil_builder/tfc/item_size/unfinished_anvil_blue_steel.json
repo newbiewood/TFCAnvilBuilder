@@ -1,0 +1,5 @@
+{
+  "ingredient": [ { "item": "tfc_anvil_builder:unfinished_anvil_blue_steel_1" }, { "item": "tfc_anvil_builder:unfinished_anvil_blue_steel_2" }, { "item": "tfc_anvil_builder:unfinished_anvil_blue_steel_3" }, { "item": "tfc_anvil_builder:unfinished_anvil_blue_steel_4" }, { "item": "tfc_anvil_builder:unfinished_anvil_blue_steel_5" }, { "item": "tfc_anvil_builder:unfinished_anvil_blue_steel_6" } ],
+  "size": "huge",
+  "weight": "very_heavy"
+}

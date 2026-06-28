@@ -1,0 +1,6 @@
+{
+  "type": "tfc:heating",
+  "ingredient": { "item": "tfc_anvil_builder:unfinished_anvil_copper_2" },
+  "result_fluid": { "amount": 600, "id": "tfc:metal/copper" },
+  "temperature": 1080.0
+}

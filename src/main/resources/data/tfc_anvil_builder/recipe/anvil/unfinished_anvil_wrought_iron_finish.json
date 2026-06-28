@@ -1,0 +1,8 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": { "item": "tfc_anvil_builder:unfinished_anvil_wrought_iron_6" },
+  "tier": 2,
+  "rules": ["hit_last", "hit_second_last", "hit_third_last"],
+  "apply_bonus": false,
+  "result": { "count": 1, "id": "tfc:metal/anvil/wrought_iron" }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "tfc:heating",
+  "ingredient": { "item": "tfc_anvil_builder:unfinished_anvil_red_steel_4" },
+  "result_fluid": { "amount": 1000, "id": "tfc:metal/red_steel" },
+  "temperature": 1540.0
+}
